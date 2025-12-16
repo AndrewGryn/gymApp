@@ -1,0 +1,22 @@
+[
+  {
+    "userId": 1,
+    "firstName": "John",
+    "lastName": "Smith",
+    "username": "John.Smith",
+    "password": "Abc123XyZ9",
+    "active": true,
+    "dateOfBirth": "1995-06-15",
+    "address": "123 Main St"
+  },
+  {
+    "userId": 2,
+    "firstName": "Alice",
+    "lastName": "Brown",
+    "username": "Alice.Brown",
+    "password": "Qwe456RtY7",
+    "active": true,
+    "dateOfBirth": "1998-02-20",
+    "address": "456 Elm St"
+  }
+]

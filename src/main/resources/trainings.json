@@ -1,0 +1,18 @@
+[
+  {
+    "traineeId": 1,
+    "trainerId": 1,
+    "trainingName": "Morning Strength",
+    "trainingType": "Strength",
+    "trainingDate": "2025-12-14",
+    "trainingDuration": 60
+  },
+  {
+    "traineeId": 2,
+    "trainerId": 2,
+    "trainingName": "Cardio Blast",
+    "trainingType": "Cardio",
+    "trainingDate": "2025-12-15",
+    "trainingDuration": 45
+  }
+]

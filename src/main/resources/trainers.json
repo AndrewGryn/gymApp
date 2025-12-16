@@ -1,0 +1,20 @@
+[
+  {
+    "userId": 1,
+    "firstName": "Michael",
+    "lastName": "Jordan",
+    "username": "Michael.Jordan",
+    "password": "Trn123Xyz9",
+    "active": true,
+    "specialization": "Strength"
+  },
+  {
+    "userId": 2,
+    "firstName": "Sarah",
+    "lastName": "Connor",
+    "username": "Sarah.Connor",
+    "password": "Fit456AbC8",
+    "active": true,
+    "specialization": "Cardio"
+  }
+]
